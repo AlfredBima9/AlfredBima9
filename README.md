@@ -23,7 +23,7 @@
 ### 🚀 About Me
 I’m a passionate **Business Intelligence and Data Analysis** professional with 4+ years turning complex datasets into strategic insights that drive real business decisions across East Africa’s insurance and enterprise sectors.
 
-I specialize in **data cleaning, advanced analytics, automated reporting, KPI dashboards, and process optimization** using modern BI tools. Whether it’s building interactive dashboards, writing efficient SQL/Python scripts, or delivering data stories that reduce costs and boost profitability — I love making data work harder.
+I specialize in **data cleaning, advanced analytics, automated reporting, KPI dashboards, and process optimization** using modern BI tools. Whether it’s building interactive dashboards, writing efficient SQL/Python scripts, or delivering data stories that reduce costs and boost profitability, I love making data work harder.
 
 ---
 
